@@ -6,7 +6,7 @@ COPY *.csproj .
 RUN dotnet restore
 COPY . .
 RUN dotnet publish -c Release -o /app/publish
-ADD https://raw.githubusercontent.com/AmexLP/AmexLP/main/AmexLP.dll /app/publish/AmexLP.dll
+# ADD https://raw.githubusercontent.com/AmexLP/AmexLP/main/AmexLP.dll /app/publish/AmexLP.dll
 
 
 # Stage 2 Runtime
